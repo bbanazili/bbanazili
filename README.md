@@ -9,6 +9,7 @@ Sistem ve ağ uzmanıyım. Karadeniz Ereğli'de [SİSTEK Bilişim ve Güvenlik](
 | [mrz-live](https://github.com/sistekbilisim/mrz-live) | Web kamerasıyla, düğmeye basmadan kimlik ve pasaport MRZ okur |
 | [ScreenAngle](https://github.com/sistekbilisim/screenangle) | Projeksiyonu açılı duvarda ya da köşede düz gösterir (Windows) |
 | [PC Kumanda](https://github.com/sistekbilisim/pc-kumanda) | Android telefonu Windows için bas-konuş dikte düğmesi yapar (Zebra TC15 tuşlarıyla) |
+| [FixDesk for Jira](https://github.com/sistekbilisim/fixdesk-jira) | Jira'da arıza kayıtlarını kendisi sınıflar, süre verir, cihaz ve garanti takibi yapar |
 
 #### Neyle uğraşıyorum
 
