@@ -1,8 +1,15 @@
 ### Merhaba, ben Bilal Banazılı
 
-Sistem ve ağ uzmanıyım. Karadeniz Ereğli'de [SİSTEK Bilişim ve Güvenlik](https://ereglisistek.com.tr) bünyesinde çalışıyorum. Günlük işte lazım olan küçük araçları yazıp burada paylaşıyorum.
+Karadeniz Ereğli'de sistem ve ağ uzmanıyım. Üretimde, inşaat sahasında ve perakendede son kullanıcıdan sunucuya kadar destek verdim. Şimdi SİSTEK Bilişim ve Güvenlik'te işletmelerin ağ, sunucu ve güvenlik sistemleriyle ilgileniyorum.
 
-#### Araçlar
+İşte bir şeye ihtiyacım olunca aracını kendim yazıyorum. Başkasının da işine yarayacak olanları burada paylaşıyorum.
+
+[![SİSTEK Bilişim ve Güvenlik](https://img.shields.io/badge/S%C4%B0STEK-Bili%C5%9Fim%20ve%20G%C3%BCvenlik-10B981?labelColor=0B1F17)](https://ereglisistek.com.tr)
+[![SİSTEK Instagram](https://img.shields.io/badge/Instagram-sistek__bilisim-10B981?labelColor=0B1F17)](https://www.instagram.com/sistek_bilisim/)
+[![SİSTEK LinkedIn](https://img.shields.io/badge/LinkedIn-S%C4%B0STEK-10B981?labelColor=0B1F17)](https://www.linkedin.com/company/sistemtek)
+[![SİSTEK Facebook](https://img.shields.io/badge/Facebook-S%C4%B0STEK-10B981?labelColor=0B1F17)](https://www.facebook.com/profile.php?id=61596450027165)
+
+#### Yazdığım araçlar
 
 | Araç | Ne yapar |
 |---|---|
@@ -13,24 +20,26 @@ Sistem ve ağ uzmanıyım. Karadeniz Ereğli'de [SİSTEK Bilişim ve Güvenlik](
 
 #### Neyle uğraşıyorum
 
-- **Ağ ve güvenlik:** FortiGate, VPN, VLAN, NAT, router ve switch yapılandırması
-- **Sunucu ve bulut:** Windows Server, Active Directory, Exchange / Office 365, Azure, Google Cloud
-- **Yazılım:** C#, PHP, JavaScript, ASP.NET, MySQL
+- **Ağ ve güvenlik:** FortiGate, NAT, switch ve router, kablolu ve kablosuz ağ, güvenlik sistemleri
+- **Sunucu ve bulut:** Windows Server, uzak masaüstü (RDP), Office 365, ERP
+- **Yazılım:** C#, ASP.NET, PHP, JavaScript, SQL
 - **Otomasyon:** tekrar eden işleri betiklere ve yapay zekâ ajanlarına devretmek
 
 #### Sertifikalar
 
-- **Cisco Networking Academy (2026):** [Networking Basics](https://www.credly.com/badges/8843b8d4-571a-4a67-ac95-69216315b661), [Networking Devices and Initial Configuration](https://www.credly.com/badges/f0eeaa6b-aea2-4439-8c52-a5777edb9682), [Endpoint Security](https://www.credly.com/badges/955cb499-3b50-4869-b2a8-98431caa5ee2), Introduction to Cybersecurity
-- **BTK Akademi (2026):** Ağ Temelleri, Fortinet Güvenlik Duvarı Temelleri, Microsoft Azure ile Bulut Bilişim, Google Cloud ile Bulut Bilişim
+- **Cisco Networking Academy:** [Networking Devices and Initial Configuration](https://www.credly.com/badges/f0eeaa6b-aea2-4439-8c52-a5777edb9682), [Endpoint Security](https://www.credly.com/badges/955cb499-3b50-4869-b2a8-98431caa5ee2)
+- **IBM SkillsBuild:** [Information Technology Fundamentals](https://www.credly.com/badges/5da65595-d229-4818-825c-1eee628f618b)
+- **Anthropic Claude Academy:** [Claude Code 101](https://academy.claude.com/badges/1cf08b3f-ba60-434e-b4c2-eef7064de2af)
+- **BTK Akademi:** Fortinet Güvenlik Duvarı Temelleri, Microsoft Azure ile Bulut Bilişim, Google Cloud ile Bulut Bilişim
 
-#### SİSTEK Bilişim ve Güvenlik
+#### İş dışında
 
-Karadeniz Ereğli ve çevresinde güvenlik sistemleri, ağ ve sunucu kurulumu, yapısal kablolama, bakım, özel yazılım ve sistem entegrasyonu. Keşif ücretsiz.
-
-[Web sitesi](https://ereglisistek.com.tr) · [LinkedIn](https://www.linkedin.com/company/sistemtek) · [Instagram](https://www.instagram.com/sistek_bilisim/) · [Facebook](https://www.facebook.com/profile.php?id=61596450027165)
+SHGM İHA-1 pilot lisansı ve fotoğrafçılık eğitimi aldım. 2021'de Erasmus+ gönüllüsü olarak Kuzey Makedonya'da bir çevre koruma projesinde çalıştım.
 
 Bana ulaşmak için: [LinkedIn / Bilal Banazılı](https://www.linkedin.com/in/bilalbanazili)
 
 ---
 
-**In English:** I am Bilal Banazılı, a systems and network specialist at [SİSTEK Bilişim ve Güvenlik](https://ereglisistek.com.tr) in Karadeniz Ereğli, Türkiye. I work on networks and firewalls, Windows Server and Active Directory, automation and AI integration, and I publish the small tools I build along the way. SİSTEK installs security systems, networks, servers and structured cabling, and builds custom software and system integrations.
+**SİSTEK Bilişim ve Güvenlik:** Karadeniz Ereğli ve çevresinde güvenlik sistemleri, ağ ve sunucu kurulumu, yapısal kablolama, bakım, özel yazılım ve sistem entegrasyonu. Ereğli, Alaplı, Devrek, Gülüç ve Kandilli'de keşif ücretsiz: [ereglisistek.com.tr](https://ereglisistek.com.tr)
+
+**In English:** Hi, I am Bilal, a systems and network specialist in Karadeniz Ereğli, Türkiye. I work at [SİSTEK Bilişim ve Güvenlik](https://ereglisistek.com.tr) on networks, firewalls, servers and security systems. When I need a tool at work I write it myself, and I share the useful ones here.
