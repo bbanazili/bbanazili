@@ -13,10 +13,10 @@ Karadeniz Ereğli'de sistem ve ağ uzmanıyım. Üretimde, inşaat sahasında ve
 
 | Araç | Ne yapar |
 |---|---|
-| [mrz-live](https://github.com/sistekbilisim/mrz-live) | Web kamerasıyla, düğmeye basmadan kimlik ve pasaport MRZ okur |
-| [ScreenAngle](https://github.com/sistekbilisim/screenangle) | Projeksiyonu açılı duvarda ya da köşede düz gösterir (Windows) |
-| [PC Kumanda](https://github.com/sistekbilisim/pc-kumanda) | Android telefonu Windows için bas-konuş dikte düğmesi yapar (Zebra TC15 tuşlarıyla) |
-| [FixDesk for Jira](https://github.com/sistekbilisim/fixdesk-jira) | Jira'da arıza kayıtlarını kendisi sınıflar, süre verir, cihaz ve garanti takibi yapar |
+| [mrz-live](https://github.com/bbanazili/mrz-live) | Web kamerasıyla, düğmeye basmadan kimlik ve pasaport MRZ okur |
+| [ScreenAngle](https://github.com/bbanazili/screenangle) | Projeksiyonu açılı duvarda ya da köşede düz gösterir (Windows) |
+| [PC Kumanda](https://github.com/bbanazili/pc-kumanda) | Android telefonu Windows için bas-konuş dikte düğmesi yapar (Zebra TC15 tuşlarıyla) |
+| [FixDesk for Jira](https://github.com/bbanazili/fixdesk-jira) | Jira'da arıza kayıtlarını kendisi sınıflar, süre verir, cihaz ve garanti takibi yapar |
 
 #### Neyle uğraşıyorum
 
